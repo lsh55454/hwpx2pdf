@@ -77,7 +77,9 @@ output/*.pdf
 
 ## 라이선스
 
-이 프로젝트의 코드는 MIT 라이선스입니다.
+본 소프트웨어의 소스코드는 GNU General Public License v3.0 (GPLv3) 으로 공개합니다.
 
-LibreOffice는 별도 설치가 필요한 외부 도구이며 MPL 2.0 / LGPL v3으로 배포됩니다.  
-본 코드는 LibreOffice를 subprocess로 호출할 뿐 링크하지 않으므로, LibreOffice의 라이선스 의무가 이 코드에 전파되지 않습니다.
+- HWP/HWPX 변환 지원을 위해 [ebandal/H2Orestart](https://github.com/ebandal/H2Orestart) (GPLv3) LibreOffice 확장을 사용합니다.
+- LibreOffice는 외부 프로세스로 실행되며 소스코드에 직접 포함되지 않습니다.
+
+자세한 내용은 [LICENSE](LICENSE) 파일을 참고하세요.
