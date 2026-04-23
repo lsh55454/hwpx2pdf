@@ -11,8 +11,10 @@ LibreOffice headless를 변환 엔진으로 사용하여 레이아웃을 최대�
 ## 설치
 
 ```bash
-# 1. LibreOffice 설치 (최초 1회)
+# 1. LibreOffice 및 한글 폰트 설치 (최초 1회)
 sudo apt install libreoffice libreoffice-h2orestart  # HWPX 지원 포함
+sudo apt install fonts-nanum fonts-nanum-coding fonts-unfonts-core  # 한글 폰트
+fc-cache -fv  # 폰트 캐시 갱신
 
 # 2. 가상환경 생성 및 의존성 설치
 python3 -m venv .venv
