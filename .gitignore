@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.DS_Store
+
+# Environment variables — never commit the real one
+.env
+*.env
+.env.*
+!.env.example
+
+# User Files
+input/
+output/
